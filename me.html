@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sama</title>
+    <style>
+      body {
+        background-color: hsl(221, 100%, 96%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        border-radius: 20px;
+        width: 700px;
+        height: 450px;
+        box-shadow: 0px 20px 30px hsl(241, 100%, 89%);
+      }
+      .left {
+        background: linear-gradient(
+          to bottom,
+          hsl(252, 100%, 67%),
+          hsl(241, 81%, 54%)
+        );
+        width: 570px;
+        height: 450px;
+        border-radius: 20px;
+      }
+      .right {
+        background-color: white;
+        width: 570px;
+        height: 450px;
+        border-radius: 20px;
+      }
+      h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 35px;
+        font-size: 20px;
+        font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+        color: hsl(241, 100%, 89%);
+      }
+      .score {
+        border-radius: 50%;
+        background: linear-gradient(
+          to top,
+          hsl(252, 100%, 67%),
+          hsl(241, 81%, 54%)
+        );
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 200px;
+        height: 190px;
+        margin: 70px;
+        margin-top: 35px;
+      }
+      .score.big {
+        font-size: 2.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left">
+        <h1>Your Result</h1>
+        <div class="score">
+          <div class="big">76</div>
+          <div class="small">of 100</div>
+        </div>
+        <h2>Great</h2>
+        <p>
+          You scored higher than 65% of the people who have taken these tests.
+        </p>
+      </div>
+      <div class="right">
+        <h3>Summary</h3>
+        <div class="reaction">
+          <span>Reaction</span>
+          <span><strong>80</strong>/100</span>
+        </div>
+        <div class="memory">
+          <span>Memory</span>
+          <span><strong>92</strong>/100</span>
+        </div>
+        <div class="verbal">
+          <span><strong>61</strong>/100</span>
+        </div>
+        <div class="visual">
+          <span><strong>73</strong>/100</span>
+        </div>
+        <div class="button">
+          <button>Continue</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
